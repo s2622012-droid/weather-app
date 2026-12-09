@@ -1,0 +1,20 @@
+[project]
+name = "weather-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "s2622012-droid", email = "s2622012@stu.musashino-u.ac.jp" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "flet>=1.1.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+weather-app = "weather_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
